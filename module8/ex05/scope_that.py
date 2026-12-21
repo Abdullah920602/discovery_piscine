@@ -5,5 +5,5 @@ def add_one(num):
 
 x = 1
 print(x)
-x=add_one(x)
+add_one(x)
 print(x)
