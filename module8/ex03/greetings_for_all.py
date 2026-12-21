@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 
 def greetings(name = "noble stranger"):
-    if(not isinstance(name, str)):
-        print("Error! It was not a name.")
-    else:
+    if(isinstance(name, str)):
         print(f"Hello, {name}.")
+    else:
+        print("Error! It was not a name.")   
+       
 
 greetings('Alexandra')
 greetings('Wil')
